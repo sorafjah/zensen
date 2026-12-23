@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>低気圧と前線が通る町｜天気の3D教材</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+<meta name="description" content="低気圧が西から東へ通ると、町の天気はどう変わるか。町・天気図・断面・空気のうずの4つの見方で確かめる、中学理科の3D教材。">
+<meta name="theme-color" content="#17324d">
+<meta property="og:type" content="website"><meta property="og:title" content="低気圧と前線が通る町"><meta property="og:description" content="低気圧が西から東へ通ると、町の天気はどう変わる？ 4つの見方で確かめる、中学理科の3D教材。">
+<meta property="og:url" content="https://sorafjah.github.io/zensen/"><meta property="og:image" content="https://sorafjah.github.io/zensen/ogp.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%238cc6e6'/%3E%3Cpath d='M3 22h26' stroke='%23e0362c' stroke-width='4'/%3E%3Cpath d='M5 21a6 6 0 0 1 12 0ZM17 21a5 5 0 0 1 10 0Z' fill='%23e0362c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css?v=20261223a">
+</head>
+<body class="menu">
+<!-- build 20261223a -->
+<div id="app">
+  <header id="bar">
+    <button id="back" class="hb" aria-label="はじめの画面にもどる"></button>
+    <div id="now" role="status" aria-live="polite"><b>いま</b><span></span></div>
+    <button id="ruby" class="hb txt" aria-pressed="true"><i>ふりがな</i><em></em></button>
+    <button id="mute" class="hb" aria-label="音"></button>
+    <button id="help" class="hb" aria-label="説明をもう一度見る"></button>
+  </header>
+  <main id="play">
+    <div id="stage"><div id="tabs" role="group" aria-label="見方"></div><div id="foc"></div><div id="toast" role="status"></div></div>
+    <section id="side" class="scroll"></section>
+    <div id="bottom"><button id="pp" aria-label="時間を進める"></button><div id="tl"></div></div>
+  </main>
+  <div id="menu" class="scroll"></div>
+  <div id="ver"></div>
+</div>
+<div id="intro" hidden></div>
+<div id="boot"><p>じゅんびしています…</p></div>
+<script>
+// 読みこめなかったときに、止まったように見せない
+window.addEventListener('error',function(e){if(!window.__game){var b=document.getElementById('boot');b.innerHTML='<p>読みこめませんでした。<br>インターネットにつながっているか確かめて、もう一度ひらいてください。</p>';}},true);
+</script>
+<script type="module" src="js/main.js?v=20261223a"></script>
+</body>
+</html>
